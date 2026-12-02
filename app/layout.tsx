@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Source_Serif_4 } from "next/font/google";
 import { DemoBanner, SiteFooter, SiteHeader } from "@/components/shell";
 import "./globals.css";
+import { SiteAnalytics } from "./vercel-analytics";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <SiteAnalytics />
       </body>
     </html>
   );

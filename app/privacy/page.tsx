@@ -15,6 +15,7 @@ export default function PrivacyPage() {
         the same record is saved there. A copy is also kept in this browser so you can open the confirmation again.
       </p>
       <p>
+        Visits are counted with Vercel Web Analytics, which uses no cookies and does not identify you (see Cookies).
         There is no marketing list, no advertising profile and no sale of personal information. A live service will
         need its own privacy notice, a lawful basis, and a way to request deletion. Do not use real identity documents
         until that notice is in place.

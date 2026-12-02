@@ -13,7 +13,11 @@ export default function CookiesPage() {
         Demonstration bookings are stored in the browser&apos;s local storage under the key meridian.bookings.v1, on the
         device where the booking was made. That is not an advertising cookie. You can clear it in the browser.
       </p>
-      <p>There is no analytics or advertising tag in this start of the project.</p>
+      <p>
+        Visits are counted with Vercel Web Analytics, which uses no cookies and does not identify you: it records the
+        page visited, the site you came from, and broad details such as country, browser and device type. Staff pages
+        are not counted. There is no advertising tag.
+      </p>
     </LegalPage>
   );
 }
